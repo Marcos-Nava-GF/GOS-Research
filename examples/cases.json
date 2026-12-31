@@ -1,0 +1,30 @@
+[
+  {
+    "id": "A",
+    "question": "persistence",
+    "observations": {"delivered": true, "present_at_end": false},
+    "reported_rule": "delivery-v1",
+    "reported_result": true
+  },
+  {
+    "id": "B",
+    "question": "persistence",
+    "observations": {"delivered": true},
+    "reported_rule": "persistence-v1",
+    "reported_result": false
+  },
+  {
+    "id": "C",
+    "question": "persistence",
+    "observations": {"delivered": true, "present_at_end": false},
+    "reported_rule": "persistence-v1",
+    "reported_result": false
+  },
+  {
+    "id": "D",
+    "question": "delivery",
+    "observations": {"delivered": true, "present_at_end": false},
+    "reported_rule": "delivery-v1",
+    "reported_result": true
+  }
+]
